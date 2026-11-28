@@ -48,15 +48,7 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "weekend-warrior",
-      "from": "2",
-      "to": "3",
-      "at": "2026-11-21T22:09:54.279Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -449,5 +441,5 @@
       "streak"
     ]
   },
-  "syncedAt": "2026-11-28T00:30:53.683Z"
+  "syncedAt": "2026-11-28T22:44:59.747Z"
 }
