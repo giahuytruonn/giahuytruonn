@@ -48,7 +48,15 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "collector",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-06T23:17:46.057Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -73,7 +81,7 @@
     {
       "id": "unbroken",
       "tier": 1,
-      "value": 29
+      "value": 22
     },
     {
       "id": "night-owl",
@@ -143,12 +151,12 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 123
+      "value": 117
     },
     {
       "id": "daily-grinder",
       "tier": 0,
-      "value": 2
+      "value": 3
     },
     {
       "id": "perfect-week",
@@ -158,26 +166,31 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 20
+      "value": 23
     },
     {
       "id": "boss-slayer",
       "tier": 1,
-      "value": 1
+      "value": 2
     },
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 7
+      "value": 8
     },
     {
       "id": "collector",
-      "tier": 1,
-      "value": 6
+      "tier": 2,
+      "value": 7
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-05",
+        "cleared": 3,
+        "total": 3
+      },
       {
         "date": "2026-12-04",
         "cleared": 0,
@@ -454,22 +467,24 @@
         "total": 3
       }
     ],
-    "perfectDays": 2,
-    "run": 0,
+    "perfectDays": 3,
+    "run": 1,
     "bestRun": 1,
-    "questsDone": 20,
+    "questsDone": 23,
     "bosses": [
+      "2026-11-30",
       "2026-10-05"
     ],
-    "escapes": 7,
+    "escapes": 8,
     "kinds": [
       "contribute",
       "mp",
       "star",
       "three",
       "average",
-      "streak"
+      "streak",
+      "weekend"
     ]
   },
-  "syncedAt": "2026-12-05T23:11:31.533Z"
+  "syncedAt": "2026-12-06T23:17:46.057Z"
 }
