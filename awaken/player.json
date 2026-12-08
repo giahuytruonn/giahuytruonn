@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 117
+      "value": 118
     },
     {
       "id": "daily-grinder",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-05",
         "cleared": 3,
@@ -468,7 +473,7 @@
       }
     ],
     "perfectDays": 3,
-    "run": 1,
+    "run": 0,
     "bestRun": 1,
     "questsDone": 23,
     "bosses": [
@@ -486,5 +491,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-06T23:17:46.057Z"
+  "syncedAt": "2026-12-08T05:40:11.316Z"
 }
