@@ -2,7 +2,7 @@
   "login": "giahuytruonn",
   "level": 9,
   "overall": "B",
-  "overallPercentile": 0.7962473255064425,
+  "overallPercentile": 0.7964132268285168,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 392,
+      "value": 394,
       "rank": "A",
-      "percentile": 0.9094860473482301
+      "percentile": 0.9100224997395738
     },
     {
       "code": "AGI",
@@ -118,7 +118,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 392
+      "value": 394
     },
     {
       "id": "unbroken",
@@ -133,7 +133,7 @@
     {
       "id": "early-bird",
       "tier": 1,
-      "value": 20
+      "value": 19
     },
     {
       "id": "weekend-warrior",
@@ -193,7 +193,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 112
+      "value": 113
     },
     {
       "id": "daily-grinder",
@@ -548,5 +548,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-16T08:00:16.201Z"
+  "syncedAt": "2026-12-16T23:25:37.059Z"
 }
