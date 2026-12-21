@@ -2,7 +2,7 @@
   "login": "giahuytruonn",
   "level": 9,
   "overall": "B",
-  "overallPercentile": 0.7964132268285168,
+  "overallPercentile": 0.7945148186835095,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 18,
+      "value": 17,
       "rank": "SS",
-      "percentile": 0.9903581751585077
+      "percentile": 0.9880247354279832
     },
     {
       "code": "LUK",
@@ -228,6 +228,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-20",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-19",
         "cleared": 0,
@@ -522,11 +527,6 @@
         "date": "2026-10-17",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-16",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 4,
@@ -550,5 +550,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-20T20:33:52.140Z"
+  "syncedAt": "2026-12-21T23:32:32.899Z"
 }
